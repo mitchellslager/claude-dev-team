@@ -58,7 +58,7 @@ In a repository with a `.specify/` directory, the Lead works with [GitHub spec-k
 ## Install
 
 ```bash
-claude plugin marketplace add <git-url-of-this-repository>
+claude plugin marketplace add mitchellslager/claude-dev-team
 claude plugin install dev-team@dev-team-marketplace
 ```
 
