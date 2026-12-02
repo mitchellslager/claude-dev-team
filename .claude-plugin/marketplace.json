@@ -1,0 +1,14 @@
+{
+  "name": "dev-team-marketplace",
+  "description": "An orchestrated team of Claude Code agents: a Lead that delegates to an Architect, Engineers, a Reviewer and QA.",
+  "owner": {
+    "name": "Mitchell Slager"
+  },
+  "plugins": [
+    {
+      "name": "dev-team",
+      "source": "./plugins/dev-team",
+      "description": "Lead, Architect, Engineer, Reviewer and QA agents with a default plan-build-review-verify flow."
+    }
+  ]
+}

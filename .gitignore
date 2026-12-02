@@ -1,0 +1,12 @@
+# Local Claude Code settings
+.claude/settings.local.json
+
+# dev-team working files (plans, reports, ticket status)
+.dev-team/
+
+# Plugin type declarations written by Claude Code when it loads a mod
+.claude-plugin/types/
+plugins/*/.claude-plugin/types/
+
+node_modules/
+.DS_Store

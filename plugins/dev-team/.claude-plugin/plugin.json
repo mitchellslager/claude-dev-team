@@ -1,0 +1,17 @@
+{
+  "name": "dev-team",
+  "displayName": "Dev Team",
+  "version": "0.1.0",
+  "description": "An orchestrated team of agents: a Lead you talk to, who delegates to an Architect, Engineers, a Reviewer and QA.",
+  "author": {
+    "name": "Mitchell Slager"
+  },
+  "keywords": [
+    "orchestrator",
+    "agents",
+    "team",
+    "review",
+    "qa"
+  ],
+  "types": "./types/index.d.ts"
+}
